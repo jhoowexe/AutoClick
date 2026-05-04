@@ -1,0 +1,2 @@
+# AutoClick
+AutoClick recording
