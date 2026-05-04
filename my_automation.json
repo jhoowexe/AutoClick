@@ -1,0 +1,1678 @@
+{
+  "version": "1.0",
+  "event_count": 209,
+  "events": [
+    {
+      "event_type": "move",
+      "x": 1336,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.126
+    },
+    {
+      "event_type": "move",
+      "x": 1329,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1320,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0038
+    },
+    {
+      "event_type": "move",
+      "x": 1309,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.004
+    },
+    {
+      "event_type": "move",
+      "x": 1297,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1283,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1266,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1246,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1223,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1196,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1166,
+      "y": 644,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1134,
+      "y": 643,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1102,
+      "y": 642,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1069,
+      "y": 642,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1035,
+      "y": 642,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1001,
+      "y": 643,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 968,
+      "y": 643,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 934,
+      "y": 645,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 902,
+      "y": 646,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 873,
+      "y": 647,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 847,
+      "y": 648,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 823,
+      "y": 650,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 802,
+      "y": 651,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 793,
+      "y": 651,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 777,
+      "y": 651,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 764,
+      "y": 652,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 753,
+      "y": 652,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 742,
+      "y": 652,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 735,
+      "y": 654,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 728,
+      "y": 658,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 718,
+      "y": 661,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0159
+    },
+    {
+      "event_type": "move",
+      "x": 712,
+      "y": 662,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 705,
+      "y": 663,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 698,
+      "y": 663,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 692,
+      "y": 663,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 685,
+      "y": 663,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 680,
+      "y": 662,
+      "button": null,
+      "pressed": null,
+      "delay": 0.056
+    },
+    {
+      "event_type": "move",
+      "x": 674,
+      "y": 656,
+      "button": null,
+      "pressed": null,
+      "delay": 0.032
+    },
+    {
+      "event_type": "move",
+      "x": 667,
+      "y": 650,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0161
+    },
+    {
+      "event_type": "move",
+      "x": 660,
+      "y": 644,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 655,
+      "y": 639,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 651,
+      "y": 636,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 647,
+      "y": 633,
+      "button": null,
+      "pressed": null,
+      "delay": 0.024
+    },
+    {
+      "event_type": "click",
+      "x": 646,
+      "y": 631,
+      "button": "left",
+      "pressed": true,
+      "delay": 0.1442
+    },
+    {
+      "event_type": "release",
+      "x": 646,
+      "y": 631,
+      "button": "left",
+      "pressed": false,
+      "delay": 0.0644
+    },
+    {
+      "event_type": "move",
+      "x": 648,
+      "y": 636,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0754
+    },
+    {
+      "event_type": "move",
+      "x": 652,
+      "y": 641,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0121
+    },
+    {
+      "event_type": "move",
+      "x": 657,
+      "y": 649,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0159
+    },
+    {
+      "event_type": "move",
+      "x": 660,
+      "y": 656,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 662,
+      "y": 661,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 666,
+      "y": 674,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 667,
+      "y": 682,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 669,
+      "y": 697,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 671,
+      "y": 711,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 672,
+      "y": 719,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 673,
+      "y": 734,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 674,
+      "y": 747,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 766,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 780,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 794,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 808,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 824,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 840,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 856,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 873,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 889,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 904,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 918,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 924,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 936,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 947,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 957,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 967,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 676,
+      "y": 978,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 990,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 1001,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 1014,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 1026,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 1038,
+      "button": null,
+      "pressed": null,
+      "delay": 0.012
+    },
+    {
+      "event_type": "move",
+      "x": 677,
+      "y": 1050,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0039
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 1063,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 1076,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 1089,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 1102,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 1115,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 1127,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 678,
+      "y": 1139,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 679,
+      "y": 1149,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 679,
+      "y": 1159,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 681,
+      "y": 1169,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 682,
+      "y": 1179,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 683,
+      "y": 1189,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 685,
+      "y": 1198,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 686,
+      "y": 1207,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 689,
+      "y": 1219,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 692,
+      "y": 1227,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 694,
+      "y": 1235,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 697,
+      "y": 1242,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 701,
+      "y": 1252,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0162
+    },
+    {
+      "event_type": "move",
+      "x": 703,
+      "y": 1257,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 705,
+      "y": 1262,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 706,
+      "y": 1267,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0087
+    },
+    {
+      "event_type": "move",
+      "x": 708,
+      "y": 1272,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0073
+    },
+    {
+      "event_type": "move",
+      "x": 711,
+      "y": 1279,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 715,
+      "y": 1284,
+      "button": null,
+      "pressed": null,
+      "delay": 0.024
+    },
+    {
+      "event_type": "move",
+      "x": 718,
+      "y": 1288,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0162
+    },
+    {
+      "event_type": "move",
+      "x": 722,
+      "y": 1294,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0238
+    },
+    {
+      "event_type": "move",
+      "x": 727,
+      "y": 1301,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0161
+    },
+    {
+      "event_type": "move",
+      "x": 730,
+      "y": 1306,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 735,
+      "y": 1313,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0161
+    },
+    {
+      "event_type": "move",
+      "x": 738,
+      "y": 1317,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 741,
+      "y": 1321,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 743,
+      "y": 1326,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0241
+    },
+    {
+      "event_type": "move",
+      "x": 743,
+      "y": 1331,
+      "button": null,
+      "pressed": null,
+      "delay": 0.52
+    },
+    {
+      "event_type": "click",
+      "x": 742,
+      "y": 1332,
+      "button": "left",
+      "pressed": true,
+      "delay": 0.2604
+    },
+    {
+      "event_type": "release",
+      "x": 742,
+      "y": 1332,
+      "button": "left",
+      "pressed": false,
+      "delay": 0.0757
+    },
+    {
+      "event_type": "move",
+      "x": 746,
+      "y": 1329,
+      "button": null,
+      "pressed": null,
+      "delay": 0.4359
+    },
+    {
+      "event_type": "move",
+      "x": 753,
+      "y": 1326,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0118
+    },
+    {
+      "event_type": "move",
+      "x": 759,
+      "y": 1324,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0162
+    },
+    {
+      "event_type": "move",
+      "x": 769,
+      "y": 1323,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0159
+    },
+    {
+      "event_type": "move",
+      "x": 776,
+      "y": 1322,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 781,
+      "y": 1322,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 791,
+      "y": 1321,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 800,
+      "y": 1320,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 805,
+      "y": 1319,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 813,
+      "y": 1319,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0082
+    },
+    {
+      "event_type": "move",
+      "x": 819,
+      "y": 1318,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 824,
+      "y": 1318,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 829,
+      "y": 1318,
+      "button": null,
+      "pressed": null,
+      "delay": 0.024
+    },
+    {
+      "event_type": "move",
+      "x": 835,
+      "y": 1317,
+      "button": null,
+      "pressed": null,
+      "delay": 0.04
+    },
+    {
+      "event_type": "move",
+      "x": 841,
+      "y": 1316,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0161
+    },
+    {
+      "event_type": "move",
+      "x": 849,
+      "y": 1316,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 859,
+      "y": 1316,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 868,
+      "y": 1316,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 878,
+      "y": 1316,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 887,
+      "y": 1317,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 893,
+      "y": 1317,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 902,
+      "y": 1317,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 911,
+      "y": 1317,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 921,
+      "y": 1317,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 931,
+      "y": 1318,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 938,
+      "y": 1318,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 945,
+      "y": 1318,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0159
+    },
+    {
+      "event_type": "move",
+      "x": 954,
+      "y": 1319,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0161
+    },
+    {
+      "event_type": "move",
+      "x": 967,
+      "y": 1319,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0159
+    },
+    {
+      "event_type": "move",
+      "x": 981,
+      "y": 1320,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0161
+    },
+    {
+      "event_type": "move",
+      "x": 990,
+      "y": 1320,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 995,
+      "y": 1320,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1004,
+      "y": 1320,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1011,
+      "y": 1320,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1017,
+      "y": 1321,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1025,
+      "y": 1321,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 1030,
+      "y": 1321,
+      "button": null,
+      "pressed": null,
+      "delay": 0.024
+    },
+    {
+      "event_type": "move",
+      "x": 1023,
+      "y": 1328,
+      "button": null,
+      "pressed": null,
+      "delay": 0.1761
+    },
+    {
+      "event_type": "move",
+      "x": 1016,
+      "y": 1330,
+      "button": null,
+      "pressed": null,
+      "delay": 0.024
+    },
+    {
+      "event_type": "click",
+      "x": 1013,
+      "y": 1331,
+      "button": "left",
+      "pressed": true,
+      "delay": 0.5802
+    },
+    {
+      "event_type": "release",
+      "x": 1013,
+      "y": 1331,
+      "button": "left",
+      "pressed": false,
+      "delay": 0.1081
+    },
+    {
+      "event_type": "move",
+      "x": 1021,
+      "y": 1326,
+      "button": null,
+      "pressed": null,
+      "delay": 1.9323
+    },
+    {
+      "event_type": "move",
+      "x": 1031,
+      "y": 1319,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0074
+    },
+    {
+      "event_type": "move",
+      "x": 1043,
+      "y": 1312,
+      "button": null,
+      "pressed": null,
+      "delay": 0.004
+    },
+    {
+      "event_type": "move",
+      "x": 1060,
+      "y": 1303,
+      "button": null,
+      "pressed": null,
+      "delay": 0.004
+    },
+    {
+      "event_type": "move",
+      "x": 1081,
+      "y": 1292,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0046
+    },
+    {
+      "event_type": "move",
+      "x": 1106,
+      "y": 1278,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0035
+    },
+    {
+      "event_type": "move",
+      "x": 1135,
+      "y": 1260,
+      "button": null,
+      "pressed": null,
+      "delay": 0.004
+    },
+    {
+      "event_type": "move",
+      "x": 1168,
+      "y": 1238,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1203,
+      "y": 1214,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1242,
+      "y": 1187,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1283,
+      "y": 1158,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1326,
+      "y": 1127,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1370,
+      "y": 1095,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1414,
+      "y": 1062,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1456,
+      "y": 1030,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1497,
+      "y": 1000,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1534,
+      "y": 970,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1568,
+      "y": 943,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0119
+    },
+    {
+      "event_type": "move",
+      "x": 1599,
+      "y": 917,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0041
+    },
+    {
+      "event_type": "move",
+      "x": 1628,
+      "y": 893,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1652,
+      "y": 871,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1674,
+      "y": 851,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1684,
+      "y": 841,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1702,
+      "y": 824,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1717,
+      "y": 810,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1729,
+      "y": 799,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1744,
+      "y": 789,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1751,
+      "y": 786,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1758,
+      "y": 783,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1764,
+      "y": 780,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1772,
+      "y": 775,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1780,
+      "y": 769,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1787,
+      "y": 762,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1791,
+      "y": 756,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1794,
+      "y": 751,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 1795,
+      "y": 741,
+      "button": null,
+      "pressed": null,
+      "delay": 0.048
+    },
+    {
+      "event_type": "move",
+      "x": 1795,
+      "y": 733,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1795,
+      "y": 718,
+      "button": null,
+      "pressed": null,
+      "delay": 0.016
+    },
+    {
+      "event_type": "move",
+      "x": 1795,
+      "y": 709,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1793,
+      "y": 696,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1790,
+      "y": 684,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1785,
+      "y": 669,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0079
+    },
+    {
+      "event_type": "move",
+      "x": 1780,
+      "y": 661,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1774,
+      "y": 654,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1768,
+      "y": 649,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1762,
+      "y": 646,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0081
+    },
+    {
+      "event_type": "move",
+      "x": 1756,
+      "y": 642,
+      "button": null,
+      "pressed": null,
+      "delay": 0.0077
+    },
+    {
+      "event_type": "move",
+      "x": 1751,
+      "y": 639,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1746,
+      "y": 637,
+      "button": null,
+      "pressed": null,
+      "delay": 0.008
+    },
+    {
+      "event_type": "move",
+      "x": 1741,
+      "y": 635,
+      "button": null,
+      "pressed": null,
+      "delay": 0.1005
+    },
+    {
+      "event_type": "click",
+      "x": 1741,
+      "y": 634,
+      "button": "left",
+      "pressed": true,
+      "delay": 0.0996
+    },
+    {
+      "event_type": "release",
+      "x": 1741,
+      "y": 634,
+      "button": "left",
+      "pressed": false,
+      "delay": 0.0644
+    }
+  ]
+}

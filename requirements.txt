@@ -1,0 +1,8 @@
+# Mouse Automator — dependências Python
+# Instale com: pip install -r requirements.txt
+
+# Interface gráfica (Qt 6 binding para Python)
+PySide6>=6.5.0
+
+# Captura e controle global do mouse e teclado
+pynput>=1.7.6
